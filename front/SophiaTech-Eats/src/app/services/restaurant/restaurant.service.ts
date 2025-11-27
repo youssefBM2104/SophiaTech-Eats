@@ -12,6 +12,11 @@ export interface Dish {
   name: string;
   description: string;
   price: number;
+  toppings: Topping[];
+}
+export interface Topping {
+  name: string;
+  price: number;
 }
 
 @Injectable({
