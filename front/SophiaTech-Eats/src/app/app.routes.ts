@@ -20,8 +20,8 @@ export const routes: Routes = [
   { path: 'manager/dashboard/:restaurantId', component: RestaurantDashboardComponent },
   { path: 'manager/dish/:restaurantId', component: ManageDishComponent },
   { path: 'manager/dish/edit/:restaurantId/:dishId', component: ManageDishComponent },
+  { path: 'manager/orders/:restaurantId', component: OrderListPageComponent },
   { path: 'manager/dish/create/:restaurantId', component: CreateDishPageComponent },
   { path: 'manager/dish/update/:restaurantId/:dishId', component: UpdateDishPageComponent },
 
-  { path: 'manager/orders/:restaurantId', component: OrderListPageComponent },
 ];
