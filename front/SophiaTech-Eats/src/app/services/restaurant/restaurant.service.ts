@@ -19,10 +19,6 @@ export interface Dish {
   name: string;
   description: string;
   price: number;
-  category?: string;
-  dishType?: string;
-  dietaryLabels?: string[];
-  toppings?: Topping[];
 }
 
 @Injectable({

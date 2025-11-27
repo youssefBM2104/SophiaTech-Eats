@@ -7,6 +7,7 @@ import {RestaurantDashboardComponent} from './pages/restaurant-dashboard/restaur
 import {ManageDishComponent} from './pages/manage-dish/manage-dish.component';
 import {CreateDishPageComponent} from './pages/create-dish-page/create-dish-page.component';
 import {UpdateDishPageComponent} from './pages/update-dish-page/update-dish-page.component';
+import {OrderListPageComponent} from './pages/order-list-page/order-list-page.component';
 
 export const routes: Routes = [
   {
@@ -22,4 +23,5 @@ export const routes: Routes = [
   { path: 'manager/dish/create/:restaurantId', component: CreateDishPageComponent },
   { path: 'manager/dish/update/:restaurantId/:dishId', component: UpdateDishPageComponent },
 
+  { path: 'manager/orders/:restaurantId', component: OrderListPageComponent },
 ];
