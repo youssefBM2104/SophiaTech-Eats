@@ -112,6 +112,12 @@ public class OrderManager {
                 .filter(order -> order.getOrderStatus() == OrderStatus.VALIDATED)
                 .collect(Collectors.toList());
     }
+    public List<Order> getValidatedOrdersForRestaurant(String restaurantId) {
+        return allOrders.values().stream()
+                .filter(order -> order.getOrderStatus() == OrderStatus.VALIDATED)
+                .filter(order -> order.getRestaurantId().equals(restaurantId))
+                .collect(Collectors.toList());
+    }
 
 
 

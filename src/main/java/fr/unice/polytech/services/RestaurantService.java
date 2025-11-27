@@ -12,10 +12,6 @@ import fr.unice.polytech.services.handlers.restaurant.DynamicRestaurantHandler;
 import fr.unice.polytech.services.handlers.restaurant.StaticRestaurantHandler;
 
 import java.io.IOException;
-import java.io.OutputStream;
-import java.net.InetSocketAddress;
-import java.util.List;
-import java.util.concurrent.Executors;
 
 public class RestaurantService {
     private static final RestaurantManager restaurantManager = new RestaurantManager();
@@ -39,9 +35,6 @@ public class RestaurantService {
         registry.registerFallback(new DynamicRestaurantHandler(restaurantManager,objectMapper));
         server.start(registry);
         System.out.println("RestaurantService started on port " + port);
-        System.out.println("Serving STATIC routes:  GET /restaurants");
-        System.out.println("Now serving exact route: POST /restaurants");
-        System.out.println("Serving DYNAMIC routes: GET /restaurants/{restaurantId}/dishes");
         System.out.println("Sushi ID:"+restaurantManager.getRestaurant("Sushi Shop").getRestaurantId());
         System.out.println("Pizza ID:"+restaurantManager.getRestaurant("Pizza Palace").getRestaurantId());
 
