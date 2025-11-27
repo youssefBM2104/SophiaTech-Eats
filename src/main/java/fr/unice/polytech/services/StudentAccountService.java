@@ -34,11 +34,11 @@ public class StudentAccountService {
 
         registry.register("GET", "/accounts", new StaticAccountsHandler(accountManager, objectMapper));
         registry.register("POST", "/accounts", new StaticAccountsHandler(accountManager, objectMapper));
-        registry.registerFallback(new DynamicAccountsHandler(accountManager,objectMapper));
+        registry.registerFallback(new DynamicAccountsHandler());
 
         server.start(registry);
-        System.out.println(accountManager.getAllAccounts().get(0).getStudentID());
         System.out.println("StudentAccountService started on port " + port);
+        System.out.println("Serving STATIC routes:  GET /accounts, POST /accounts");
 
     }
 }
