@@ -102,6 +102,7 @@ export class CheckoutPageComponent implements OnInit {
         this.orderService.createOrder(orderPayload).subscribe({
             next: (res) => {
                 alert('Order placed successfully!');
+                this.studentService.refreshStudents();
                 this.cartService.clearCart();
                 this.router.navigate(['/student/orders']);
             },

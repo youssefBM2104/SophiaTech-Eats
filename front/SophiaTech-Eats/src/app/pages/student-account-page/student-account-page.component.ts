@@ -67,6 +67,7 @@ export class StudentAccountPageComponent implements OnInit {
 
     if (this.studentId) {
       this.loadLocations();
+      this.studentService.refreshStudents();
       this.loadBankInfo();
     }
   }
